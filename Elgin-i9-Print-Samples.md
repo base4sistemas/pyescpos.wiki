@@ -18,7 +18,7 @@ Should print the following:
 
 ## Barcode Code128 A
 
-The following snippet will render 2D barcode Code128 A:
+The following snippet will render 2D barcode Code128 A (**note** this is a *raw* `GS k` barcode example, a standard ESC/POS barcode support that is not directly related with any particular implementation):
 
 ```python
 commands = gs_k_barcode(CODE128, '{A0123456789012345678912',
