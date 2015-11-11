@@ -16,6 +16,22 @@ Should print the following:
 
 ![Elgin i9 text sizes sample](https://dl.dropboxusercontent.com/u/1277967/github/pyescpos/wiki/elgin-i9_set-text-size.png)
 
+## Barcode Code128 A
+
+The following snippet will render 2D barcode Code128 A:
+
+```python
+commands = gs_k_barcode(CODE128, '{A0123456789012345678912',
+        barcode_height=96,
+        barcode_width=barcode.BARCODE_NORMAL_WIDTH,
+        barcode_hri=barcode.BARCODE_HRI_BOTTOM)
+
+for cmd in commands:
+    printer.device.write(cmd)
+```
+
+![Elgin i9 barcode Code128 A](https://dl.dropboxusercontent.com/u/1277967/github/pyescpos/wiki/elgin-i9_code128-a.png)
+
 ## Sandbox Print Sample
 
 The following print sample was create with [this script](https://gist.github.com/danielgoncalves/086460533247379f2f07):
