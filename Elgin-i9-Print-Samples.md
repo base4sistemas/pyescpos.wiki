@@ -1,4 +1,4 @@
-This page illustrates some print samples on an Elgin i9 model.
+This page illustrates some print samples on an Elgin i9 thermal mini-printer.
 
 ## Text Sizes
 
