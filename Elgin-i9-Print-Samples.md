@@ -15,3 +15,9 @@ printer.text('Normal text again!')
 Should print the following:
 
 ![Elgin i9 text sizes sample](https://dl.dropboxusercontent.com/u/1277967/github/pyescpos/wiki/elgin-i9_set-text-size.png)
+
+## Sandbox Print Sample
+
+The following print sample was create with [this script](https://gist.github.com/danielgoncalves/086460533247379f2f07):
+
+![Elgin i9 sandbox print sample](https://dl.dropboxusercontent.com/u/1277967/github/pyescpos/wiki/elgin-i9_sandbox-result.png)
