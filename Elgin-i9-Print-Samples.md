@@ -14,7 +14,7 @@ printer.text('Normal text again!')
 
 Should print the following:
 
-![Elgin i9 text sizes sample](https://dl.dropboxusercontent.com/u/1277967/github/pyescpos/wiki/elgin-i9_set-text-size.png)
+![Elgin i9 text sizes sample](images/elgin-i9_set-text-size.png)
 
 ## Barcode Code128 A
 
@@ -30,10 +30,11 @@ for cmd in commands:
     printer.device.write(cmd)
 ```
 
-![Elgin i9 barcode Code128 A](https://dl.dropboxusercontent.com/u/1277967/github/pyescpos/wiki/elgin-i9_code128-a.png)
+![Elgin i9 barcode Code128 A](images/elgin-i9_code128-a.png)
 
 ## Sandbox Print Sample
 
 The following print sample was create with [this script](https://gist.github.com/danielgoncalves/086460533247379f2f07):
 
-![Elgin i9 sandbox print sample](https://dl.dropboxusercontent.com/u/1277967/github/pyescpos/wiki/elgin-i9_sandbox-result.png)
+![Elgin i9 sandbox print sample](images/elgin-i9_sandbox-result.png)
+
