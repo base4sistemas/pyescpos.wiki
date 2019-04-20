@@ -1,4 +1,3 @@
-# List of main functions implemented for Generic EPSON
 
 **init(self)**:
    - self.device.write('\x1B\x40')
