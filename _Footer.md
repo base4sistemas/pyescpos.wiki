@@ -1,1 +1,0 @@
-# Function implemented for Generic EPSON
