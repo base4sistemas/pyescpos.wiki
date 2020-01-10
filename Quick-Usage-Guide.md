@@ -46,7 +46,7 @@ Method | Description
 
 Cash drawers are identified according to the port in which they are connected. This relation between drawers and ports does not exists in the ESC/POS specification and it was just a design decision to normalize cash drawers handling. From the client application perspective, drawers are simply connected to ports `0`, `1`, `2`, and so on.
 
-If printer physically does not have this feature (does not have cash drawer ports) then no exception should be raised, so it is safe to call this method without any previous checks. On the other hand, if printer does have this feature but client application pass in an invalid port number, a `escpos.exceptions.CashDrawerException` will be raised.
+If printer physically does not have this feature (does not have cash drawer ports) then no exception should be raised, so it is safe to call this method without any previous checks. On the other hand, if printer does have this feature but client application pass in an invalid port number, an `escpos.exceptions.CashDrawerException` will be raised.
 
 ## Printing QRCodes
 
