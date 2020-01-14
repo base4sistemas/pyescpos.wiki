@@ -31,6 +31,7 @@ Method | Description
 `p.justify_left()` | Set left justification. All subsequent text should be left aligned.
 `p.justify_center()` | Set centered justification. All subsequent text should be centered.
 `p.justify_right()` | Set right justification. All subsequent text should be right aligned.
+`p.set_code_page(n)` | Set printer's code page.
 `p.set_text_size(width, height)` | Set font size to `width` and `height`. These arguments should be integers ranging from 0 to 7 whose meaning is the magnification of the text in either direction (`0` for 1x -- normal text, `1` for 2x -- width and/or height, and so on until `7` for maximum 8x magnification).
 `p.set_expanded(flag)` | Switch expanded text mode. Argument `flag` must be a boolean (`True` on, `False` off).
 `p.set_condensed(flag)` | Switch condensed text mode. Argument `flag` must be a boolean (`True` on, `False` off).
