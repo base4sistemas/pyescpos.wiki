@@ -5,6 +5,8 @@ You are likely to get permission errors when trying to access the USB port on Li
 SUBSYSTEM="usb", ATTR{idVendor}=="20d1", ATTR{idProduct}=="7008", MODE="666"
 ```
 
+If you need more information on your device, try `lsusb -d 20d1:7008 -v`.
+
 ### References
 
 * [PyUSB](https://github.com/pyusb/pyusb) library (see also their wiki pages)
