@@ -2,6 +2,6 @@ Printers **may print blank lines** when barcode symbology "Code 128" (codeset "A
 
 | Manufacturer | Printer Model | Code 128 A Max Digits |
 |--------------|---------------|-----------------------|
-| Elgin        | RM-22         | 14                    |
+| Bematech     | MP-2800 TH    | 14                    |
 | Daruma       | DR-700        | 26                    |
-|              |               |                       |
+| Elgin        | RM-22         | 14                    |
