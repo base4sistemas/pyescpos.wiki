@@ -32,11 +32,14 @@ Method | Description
 `p.justify_center()` | Set centered justification. All subsequent text should be centered.
 `p.justify_right()` | Set right justification. All subsequent text should be right aligned.
 `p.set_code_page(n)` | Set printer's code page.
+`p.set_font(font)` | Set font to one of available fonts (see `escpos.impl.epson.AVAILABLE_FONTS`).
+`p.set_mode(font=FONT_A, emphasized=False, underline=False, expanded=False)` | Set various font attributes at once. See `set_font()`.
 `p.set_text_size(width, height)` | Set font size to `width` and `height`. These arguments should be integers ranging from 0 to 7 whose meaning is the magnification of the text in either direction (`0` for 1x -- normal text, `1` for 2x -- width and/or height, and so on until `7` for maximum 8x magnification).
 `p.set_expanded(flag)` | Switch expanded text mode. Argument `flag` must be a boolean (`True` on, `False` off).
 `p.set_condensed(flag)` | Switch condensed text mode. Argument `flag` must be a boolean (`True` on, `False` off).
 `p.set_emphasized(flag)` | Switch emphasized text mode. Argument `flag` must be a boolean (`True` on, `False` off).
-`p.cut(partial=True)` | Trigger printer cutter to perform a partial (default) or full paper cut.
+`p.set_double_strike(flag)` | Switch double strike mode. Argument `flag` must be a boolean (`True` on, `False` off).
+`p.cut(partial=True, feed=0)` | Trigger printer cutter to perform a partial (default) or full paper cut. Argument `feed` must be a value from `0` to `255` (inclusive).
 `p.kick_drawer(port=0, **kwargs)` | Kick drawer connected to the given `port`. Refer to **Dealing with Cash Drawers** below for more details.
 `p.ean8(data, **kwargs)` | Print given `data` rendered as **JAN-8/EAN-8** barcode symbology.
 `p.ean13(data, **kwargs)` | Print given `data` rendered as **JAN-13/EAN-13** barcode symbology.
